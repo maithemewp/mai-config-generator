@@ -1,0 +1,43 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MAI_CONFIG_GENERATOR_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-config-generator.php
+
+		-
+			message: '#^Constant MAI_CONFIG_GENERATOR_VERSION not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-config-generator.php
+
+		-
+			message: '#^Function mai_get_dir not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: mai-config-generator.php
+
+		-
+			message: '#^Function mai_get_options not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: mai-config-generator.php
+
+		-
+			message: '#^Function mai_has_string not found\.$#'
+			identifier: function.notFound
+			count: 5
+			path: mai-config-generator.php
+
+		-
+			message: '#^Parameter \#3 \$deps of function wp_enqueue_script expects array\<non\-empty\-string\>, '''' given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-config-generator.php
+
+		-
+			message: '#^Static property Mai_Config_Generator\:\:\$instance \(Mai_Config_Generator\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-config-generator.php
