@@ -6,6 +6,7 @@
  * Description:     Generate config.php content for setting defaults in a custom Mai Theme (v2 only).
  * Version:         1.2.4
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
