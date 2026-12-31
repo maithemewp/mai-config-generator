@@ -1,13 +1,13 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-30 by Claude (Opus 5.6)
 
 ## Now
 
-1.2.4 is released (PUC 6.0). `develop` carries the fleet "current and consistent" pass: the fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline (11 errors), `config.platform.php` pinned to `Requires PHP` 8.1, and `mai-sites.json` gitignored.
+1.2.5 is released (tag `1.2.5`): on PHP older than 8.1 the plugin turns itself off with a Dashboard notice instead of a fatal. No local site links the plugin, so it had no smoke test. It also ships the fleet "current and consistent" pass: the fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline (11 errors), `config.platform.php` pinned to `Requires PHP` 8.1, and `mai-sites.json` gitignored.
 
 ## Next
 
-- Patch re-release with the new exclusions (fleet plan decision 4B), when Mike approves it.
+- Nothing planned.
 
 ## Blocked / waiting on
 

@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Config Generator
  * Plugin URI:      https://bizbudding.com/products/mai-config-generator/
  * Description:     Generate config.php content for setting defaults in a custom Mai Theme (v2 only).
- * Version:         1.2.4
+ * Version:         1.2.5
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *
@@ -104,7 +104,7 @@ final class Mai_Config_Generator {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_CONFIG_GENERATOR_VERSION' ) ) {
-			define( 'MAI_CONFIG_GENERATOR_VERSION', '1.2.4' );
+			define( 'MAI_CONFIG_GENERATOR_VERSION', '1.2.5' );
 		}
 
 		// Plugin Folder Path.
